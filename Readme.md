@@ -25,11 +25,11 @@ Whether you are forecasting sales, predicting customer churn, estimating operati
 The repository is intentionally kept flat and simple, with all files placed directly in the root directory:
 
 ```text
-.
+|---Predictive insight Engine--Theorytical Aspect
 ├── predictive_insight_engine.ipynb   # Main analysis, modeling, and insight notebook
-├── dataset.xlsx                      # Your input Excel dataset
-├── requirements.txt                  # Python library dependencies
-└── README.md                         # Project documentation
+├── Readme.md                        # Project documentation
+├── RealEstate_HousePrice_Dataset.xlsx   # Your input Excel dataset                  
+└── project_dependencies.txt             # Python library dependencies
 ```
 
 ---
